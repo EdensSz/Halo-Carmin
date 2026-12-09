@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://halocarmin.fr/sitemap.xml
+Sitemap: https://halo-carmin.fr/sitemap.xml
