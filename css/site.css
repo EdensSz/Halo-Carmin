@@ -433,6 +433,9 @@ h1{font-size:2.3rem}h2{font-size:1.9rem}h3{font-size:1.15rem;font-weight:300;let
 .pied-id,.pied-bas{color:rgba(255,255,255,.5)}
 .pied-bas{border-top-color:rgba(255,255,255,.12)}
 .pied-simple{background:none;color:var(--doux)}
+.pied .rea{padding:26px 0}
+.pied .pied-cols{padding-top:44px;padding-bottom:36px}
+.pied .pied-bas{padding-top:20px;padding-bottom:28px}
 
 @media (min-width:700px){
   h1{font-size:3rem}h2{font-size:2.5rem}
